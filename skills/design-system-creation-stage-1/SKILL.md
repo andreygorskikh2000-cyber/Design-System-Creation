@@ -136,9 +136,9 @@ Build the atoms first, then the molecules from atom instances, then the organism
 - If there is a mockup, place the `design-system` section next to it on the same page.
 - If there is no mockup, create a page named `ui kit` and place it there.
 
-**Rows, from left to right** (each item is its own Figma section):
+**Columns, from left to right.** Each item is its own Figma section. The sections in one column are stacked from top to bottom, and the columns sit side by side:
 
-| Row | Sections |
+| Column | Sections, from top to bottom |
 |---|---|
 | 1 | `logos` · `fonts` · `colors` · `icons` · `gaps-system` |
 | 2 | `buttons, links and tabs` (including pagination and breadcrumbs) · `other elements` |
@@ -151,7 +151,13 @@ Build the atoms first, then the molecules from atom instances, then the organism
 - Inside each section: 80 px padding from the section's edges.
 - 120 px between component sets.
 - 40 px between the variants inside one component set.
-- Each component set has a text heading above it. Sections have no background fill.
+- Each component set has a text heading above it.
+
+**Colors of the overview**
+- The outer `design-system` section has the background fill `#292929`.
+- Every inner section (`logos`, `fonts`, `colors`, … `organisms`) has the background fill `#1E1E1E`.
+- All descriptive text is white (`#FFFFFF`): section names, component set headings, labels, values, variable and token names, and the font names and style names in the `fonts` section.
+- These overview colors are for the documentation only. They are not tokens or variables, and the check in step 11 doesn't count them as hardcoded colors.
 
 **fonts:** show a sample of each text style, labelled with its name and values.
 
@@ -171,10 +177,11 @@ Build the atoms first, then the molecules from atom instances, then the organism
 
 1. Take a screenshot of every section and of the mockup copy.
 2. Check that:
-   - no hardcoded colors remain
+   - no hardcoded colors remain in the components (the overview colors from section 9 are allowed)
+   - the overview uses `#292929` for the `design-system` section, `#1E1E1E` for the inner sections and white for all descriptive text
    - every name follows section 5
    - every component has `resolution=desktop`
-   - the spacing matches section 9
+   - the spacing and the column layout match section 9
    - the copy looks the same as the original, apart from the unified elements
 3. Tell the user:
    - what was unified, and which values won
