@@ -1,6 +1,6 @@
 {
   "name": "design-system-creation-stage-1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Design system creation. Stage 1: build a desktop UI kit and design system in Figma (tokens, variables, text styles, unified components) from a mockup, files or the user's requirements.",
   "keywords": ["figma", "design-system", "ui-kit", "tokens", "variables", "components"]
 }
