@@ -1,0 +1,12 @@
+{
+  "name": "design-system-creation",
+  "owner": { "name": "design-system-creation" },
+  "plugins": [
+    {
+      "name": "design-system-creation-stage-1",
+      "source": "./",
+      "description": "Build a desktop UI kit and design system in Figma: tokens, variables, text styles and unified components.",
+      "version": "1.0.0"
+    }
+  ]
+}
